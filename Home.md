@@ -1,7 +1,23 @@
 ## Getting Started
 
-- [[Getting Started/Onboarding]]
-- [[Getting Started/Tooling Setup]]
+# 📘 Wiki Home
+
+Welcome to the documentation hub. Use the links below to navigate to different areas of this project.
+
+---
+
+## 📁 Getting Started
+- 📄 [Onboarding](Getting-Started/Onboarding)
+- 📄 [Tooling Setup](Getting-Started/Tooling-Setup)
+
+---
+
+## 📁 CICD
+- 📄 [GitHub Actions Basics](CICD/GitHub-Actions-Basics)
+- 📄 [Runner Configuration](CICD/Runner-Configuration)
+
+---
+
 
 
 ```mermaid 
