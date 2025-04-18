@@ -1,3 +1,9 @@
+## Getting Started
+
+- [[Getting Started/Onboarding]]
+- [[Getting Started/Tooling Setup]]
+
+
 ```mermaid 
 flowchart TD
 %% Nodes
